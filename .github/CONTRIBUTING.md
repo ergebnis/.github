@@ -51,7 +51,7 @@ to detect coding standard violations and update the documentation!
 
 ## Help
 
-:bulb: Run
+💡 Run
 
 ```sh
 make help
