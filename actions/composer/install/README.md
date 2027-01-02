@@ -29,13 +29,13 @@ jobs:
         uses: "actions/checkout@v7.0.1"
 
       - name: "Set up PHP"
-        uses: "shivammathur/setup-php@2.40.0"
+        uses: "shivammathur/setup-php@2.41.0"
         with:
           coverage: "none"
           php-version: "8.1"
 
       - name: "Determine composer cache directory"
-        uses: "ergebnis/.github/actions/composer/determine-cache-directory@1.17.1"
+        uses: "ergebnis/.github/actions/composer/determine-cache-directory@1.18.0"
 
       - name: "Cache dependencies installed with composer"
         uses: "actions/cache@v6.1.0"
@@ -45,7 +45,7 @@ jobs:
           restore-keys: "composer-${{ matrix.dependencies }}-"
 
       - name: "Install ${{ matrix.dependencies }} dependencies with composer"
-        uses: "ergebnis/.github/actions/composer/install@1.17.1"
+        uses: "ergebnis/.github/actions/composer/install@1.18.0"
         with:
           dependencies: "${{ matrix.dependencies }}"
 ```

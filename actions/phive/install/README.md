@@ -22,14 +22,14 @@ jobs:
         uses: "actions/checkout@v7.0.1"
 
       - name: "Set up PHP"
-        uses: "shivammathur/setup-php@2.40.0"
+        uses: "shivammathur/setup-php@2.41.0"
         with:
           coverage: "none"
           php-version: "8.1"
           tools: "phive"
 
       - name: "Install dependencies with phive"
-        uses: "ergebnis/.github/actions/phive/install@1.17.1"
+        uses: "ergebnis/.github/actions/phive/install@1.18.0"
         with:
           trust-gpg-keys: "0x033E5F8D801A2F8D,0x2A8299CE842DD38C"
 ```

@@ -20,7 +20,7 @@ jobs:
 
     steps:
       - name: "Publish release"
-        uses: "ergebnis/.github/actions/github/release/publish@1.17.1"
+        uses: "ergebnis/.github/actions/github/release/publish@1.18.0"
         with:
           github-token: "${{ secrets.ERGEBNIS_BOT_TOKEN }}"
           release-id: "9001"

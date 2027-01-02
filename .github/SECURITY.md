@@ -4,13 +4,13 @@
 
 The following versions of `ergebnis/.github` have active support:
 
-- `^1.17.1`
+- `^1.18.0`
 
 ## Unsupported Versions
 
 The following versions of `ergebnis/.github` have reached their end of life:
 
-- `<1.17.1`
+- `<1.18.0`
 
 ## Reporting a Vulnerability
 

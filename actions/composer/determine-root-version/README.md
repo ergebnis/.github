@@ -24,13 +24,13 @@ jobs:
         uses: "actions/checkout@v7.0.1"
 
       - name: "Set up PHP"
-        uses: "shivammathur/setup-php@2.40.0"
+        uses: "shivammathur/setup-php@2.41.0"
         with:
           coverage: "none"
           php-version: "8.1"
 
       - name: "Determine composer root version"
-        uses: "ergebnis/.github/actions/composer/determine-root-version@1.17.1"
+        uses: "ergebnis/.github/actions/composer/determine-root-version@1.18.0"
 ```
 
 For details, see [`action.yaml`](action.yaml).
