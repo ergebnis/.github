@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`1.17.1...main`][1.17.1...main].
 
+### Added
+
+- Added a `body` input to `github/release/create` to allow creating releases with a body instead of generated release notes ([#358]), by [@localheinz]
+
 ## [`1.17.1`][1.17.1]
 
 For a full diff see [`1.17.0...1.17.1`][1.17.0...1.17.1].
@@ -415,6 +419,7 @@ For a full diff see [`ca7f15d...1.0.0`][ca7f15d...1.0.0].
 [#328]: https://github.com/ergebnis/.github/pull/328
 [#329]: https://github.com/ergebnis/.github/pull/329
 [#334]: https://github.com/ergebnis/.github/pull/334
+[#358]: https://github.com/ergebnis/.github/pull/358
 
 [@dependabot]: https://github.com/dependabot
 [@ellisvalentiner]: https://github.com/ellisvalentiner

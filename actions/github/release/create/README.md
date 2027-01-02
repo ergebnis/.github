@@ -2,7 +2,7 @@
 
 This action creates a release.
 
-This is useful when you automatically want to create releases with [automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes).
+This is useful when you automatically want to create releases with [automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes) or with a body of your own.
 
 ```yaml
 name: "Release"
@@ -29,6 +29,7 @@ For details, see [`action.yaml`](action.yaml).
 
 ## Inputs
 
+- `body`, optional: The body of the release. When empty, GitHub generates the release notes.
 - `draft`, optional: Whether to create a draft or a published release.
 - `github-token`, required: The GitHub token of a user with permission to create a release.
 - `prerelease`, optional: Whether to identify the release as a prerelease or a full release.

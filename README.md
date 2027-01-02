@@ -106,7 +106,7 @@ This is useful when you want to automatically merge a pull request, but prefer t
 
 This action creates a release.
 
-This is useful when you automatically want to create releases with [automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes).
+This is useful when you automatically want to create releases with [automatically generated release notes](https://docs.github.com/en/repositories/releasing-projects-on-github/automatically-generated-release-notes) or with a body of your own.
 
 💡 Find out more in the documentation for [`ergebnis/.github/actions/github/release/create`](actions/github/release/create/README.md).
 
