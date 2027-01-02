@@ -9,6 +9,10 @@ name: "Create a release"
 description: "Creates a release"
 
 inputs:
+  body:
+    description: "The body of the release. When empty, GitHub generates the release notes"
+    required: false
+    default: ""
   draft:
     description: "Whether to create a draft or a published release"
     required: false
@@ -33,6 +37,7 @@ runs:
     - name: "Create release"
       uses: "actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3" # v9.0.0
       env:
+        BODY: "${{ inputs.body }}"
         DRAFT: "${{ inputs.draft }}"
         PRERELEASE: "${{ inputs.prerelease }}"
       with:
@@ -46,8 +51,9 @@ runs:
 
           try {
             const response = await github.rest.repos.createRelease({
+              body: process.env.BODY || undefined,
               draft: process.env.DRAFT === 'true',
-              generate_release_notes: true,
+              generate_release_notes: !process.env.BODY,
               name: process.env.RELEASE_TAG,
               owner: context.repo.owner,
               prerelease: process.env.PRERELEASE === 'true',
